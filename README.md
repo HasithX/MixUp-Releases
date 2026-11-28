@@ -43,7 +43,7 @@
 
 | File | Minimum Android | SHA-256 Checksum |
 | :--- | :--- | :--- |
-| `MixUp-v4.0-release.apk` | Android 7.0+ (API 24+) | `143d8a87dd3457926ba45dc5c14dbf0b6ec283b186e7e183d79b79d5f5c7f7b2` |
+| `MixUp-v4.0-release.apk` | Android 7.0+ (API 24+) | `8913a41597375d7c4f3ee346fdc14a8e323c042a5d79796082bfb6bff3a0c9d8` |
 
 ---
 
