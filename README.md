@@ -24,7 +24,7 @@
 ## Highlights
 
 - **Fast Start & Pre-Caching**: Streams chunked audio immediately and automatically caches upcoming tracks in the background (350 MB smart LRU cache) for instant Next/Previous track transitions.
-- **Offline Downloads**: Save tracks permanently for offline listening anytime, or import public Spotify playlists/albums directly into your library.
+- **Offline Downloads**: Save tracks permanently for offline listening (with one-tap stop/cancel anytime), or import public Spotify & YouTube Music playlists directly into your library.
 - **Synchronized Lyrics**: Real-time time-synced LRC lyrics with tap-to-seek navigation.
 - **Background Controls**: Rich Android MediaStyle lockscreen and notification controls with album art and native playback wave progress bar.
 - **Multi-User Vault**: Sign in or create an account to keep Favorites, Custom Playlists, and Recent History isolated and synced safely.
@@ -34,16 +34,16 @@
 
 ## Download & Install
 
-1. Open the [Releases Page](https://github.com/HasithX/MixUp-Releases/releases/latest) and download **`MixUp-v4.1-release.apk`**.
+1. Open the [Releases Page](https://github.com/HasithX/MixUp-Releases/releases/latest) and download **`MixUp-v4.2-release.apk`**.
 2. Open the downloaded `.apk` on your Android phone (`Android 7.0+` / API 24+).
 3. Allow **"Install unknown apps"** if prompted by your browser or file manager.
 4. Launch MixUp, sign in or create an account, and allow notification permissions for lockscreen playback controls.
 
-### Latest Release Verification (`v4.1.0`)
+### Latest Release Verification (`v4.2.0`)
 
 | File | Minimum Android | SHA-256 Checksum |
 | :--- | :--- | :--- |
-| `MixUp-v4.1-release.apk` | Android 7.0+ (API 24+) | `1974726d5cc6516231ba162ddfc5e0bc068d9efc432a2a02b928c2c45b96ee48` |
+| `MixUp-v4.2-release.apk` | Android 7.0+ (API 24+) | `56723a43a8d56c48d58617ccb363b22909758ed6fae4d004782a56d9df15c8c0` |
 
 ---
 
