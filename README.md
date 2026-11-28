@@ -28,22 +28,22 @@
 - **Synchronized Lyrics**: Real-time time-synced LRC lyrics with tap-to-seek navigation.
 - **Background Controls**: Rich Android MediaStyle lockscreen and notification controls with album art and native playback wave progress bar.
 - **Multi-User Vault**: Sign in or create an account to keep Favorites, Custom Playlists, and Recent History isolated and synced safely.
-- **Built-in Update Checker**: Check for new APK updates cleanly from inside **Library -> Settings**.
+- **Built-in Update Checker**: Check for new APK updates cleanly from **Home** (top-right profile icon) or **Library -> Settings**.
 
 ---
 
 ## Download & Install
 
-1. Open the [Releases Page](https://github.com/HasithX/MixUp-Releases/releases/latest) and download **`MixUp-v4.0-release.apk`**.
+1. Open the [Releases Page](https://github.com/HasithX/MixUp-Releases/releases/latest) and download **`MixUp-v4.1-release.apk`**.
 2. Open the downloaded `.apk` on your Android phone (`Android 7.0+` / API 24+).
 3. Allow **"Install unknown apps"** if prompted by your browser or file manager.
 4. Launch MixUp, sign in or create an account, and allow notification permissions for lockscreen playback controls.
 
-### Latest Release Verification (`v4.0.0`)
+### Latest Release Verification (`v4.1.0`)
 
 | File | Minimum Android | SHA-256 Checksum |
 | :--- | :--- | :--- |
-| `MixUp-v4.0-release.apk` | Android 7.0+ (API 24+) | `8913a41597375d7c4f3ee346fdc14a8e323c042a5d79796082bfb6bff3a0c9d8` |
+| `MixUp-v4.1-release.apk` | Android 7.0+ (API 24+) | `1974726d5cc6516231ba162ddfc5e0bc068d9efc432a2a02b928c2c45b96ee48` |
 
 ---
 
