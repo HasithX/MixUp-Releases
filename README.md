@@ -34,16 +34,16 @@
 
 ## Download & Install
 
-1. Open the [Releases Page](https://github.com/HasithX/MixUp-Releases/releases/latest) and download **`MixUp-v4.2-release.apk`**.
+1. Open the [Releases Page](https://github.com/HasithX/MixUp-Releases/releases/latest) and download **`MixUp-v4.3-release.apk`**.
 2. Open the downloaded `.apk` on your Android phone (`Android 7.0+` / API 24+).
 3. Allow **"Install unknown apps"** if prompted by your browser or file manager.
 4. Launch MixUp, sign in or create an account, and allow notification permissions for lockscreen playback controls.
 
-### Latest Release Verification (`v4.2.0`)
+### Latest Release Verification (`v4.3.0`)
 
 | File | Minimum Android | SHA-256 Checksum |
 | :--- | :--- | :--- |
-| `MixUp-v4.2-release.apk` | Android 7.0+ (API 24+) | `56723a43a8d56c48d58617ccb363b22909758ed6fae4d004782a56d9df15c8c0` |
+| `MixUp-v4.3-release.apk` | Android 7.0+ (API 24+) | `d07a537dd827b4cea04d126f34ad6692ae51689b37b4e87e4abf10ceddb4221f` |
 
 ---
 
